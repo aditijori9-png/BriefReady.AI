@@ -5,7 +5,7 @@
 
 BriefReady transforms messy client messages into clear, structured project briefs. Freelancers can paste client requirements, identify what is clear and what is missing, ask relevant follow-up questions, and establish project scope before work begins.
 
-**Live Demo:** [BriefReady](https://briefready-upgrade-185105.netlify.app) | No sign-up required.
+**Live Demo:** (https://briefready-upgrade-185105.netlify.app) | No sign-up required.
 
 ## Features
 
